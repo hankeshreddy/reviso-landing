@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Get Reviso on Google Play</title>
+<meta name="description" content="Reviso: AI Revision &amp; MCQs. Free on Google Play.">
+<meta property="og:title" content="Reviso: AI Revision &amp; MCQs">
+<meta property="og:description" content="Free on Google Play. Reviso tells you what to revise each day so you remember it on exam day.">
+<meta property="og:image" content="https://www.reviso.in/assets/reviso-icon.png">
+<meta property="og:url" content="https://www.reviso.in/app">
+<link rel="icon" href="/assets/reviso-icon.png">
+<script>
+  // Short link for Instagram and other in-app browsers: sends people straight to the Play Store.
+  // ?s=<source> tags the install in Play Console (default "instagram").
+  (function () {
+    var pkg = 'com.reviso.revision';
+    var src = (new URLSearchParams(location.search).get('s') || 'instagram').replace(/[^a-z0-9_-]/gi, '').slice(0, 30) || 'instagram';
+    var ref = encodeURIComponent('utm_source=' + src + '&utm_medium=link');
+    var web = 'https://play.google.com/store/apps/details?id=' + pkg + '&referrer=' + ref;
+    window.__play = web;
+    var android = /android/i.test(navigator.userAgent);
+    if (android) {
+      // Opens the Play Store app itself, even from Instagram's built-in browser; falls back to the web page.
+      location.replace('intent://details?id=' + pkg + '&referrer=' + ref +
+        '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' + encodeURIComponent(web) + ';end');
+    } else {
+      location.replace(web);
+    }
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://play.google.com/store/apps/details?id=com.reviso.revision&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dlink"></noscript>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#fff;font-family:Arial,Helvetica,sans-serif;color:#1f2937;text-align:center}
+  .w{padding:24px;max-width:360px}
+  .logo{font-size:30px;font-weight:bold;color:#1B2A6B;margin-bottom:10px}
+  .logo span{color:#F5A623}
+  p{font-size:15px;line-height:1.5;margin:0 0 22px;color:#4b5563}
+  a.b{display:inline-block}
+  a.b img{width:200px;height:auto}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="logo">reviso<span>.</span></div>
+  <p>Opening Google Play…<br>If nothing happens, tap the button below.</p>
+  <a class="b" id="go" href="https://play.google.com/store/apps/details?id=com.reviso.revision&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dlink"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+</div>
+<script>if (window.__play) document.getElementById('go').href = window.__play;</script>
+</body>
+</html>
